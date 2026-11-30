@@ -40,6 +40,16 @@ This project focuses on low-level system development, implementing core operatin
 - DMA / PCI driver framework
 - Audio driver support
 - Task State Segment (TSS) integration
+
+### Project History
+
+Hashx86 began in July 2024 as an independent exploration of x86 architecture and operating system development.
+The original implementation was developed without third-party libraries. As the project evolved, development migrated to this organization repository to support its continued growth and maintenance.
+
+The legacy repository preserves the original commit history and early implementations, documenting the project's technical evolution from its inception.
+
+**Legacy Repository:** [View original repository](https://github.com/sdmdg/Hashx86)
+
 ---
 
 ## 🖼 Demonstrations
@@ -107,10 +117,6 @@ Hashx86 is currently under active development. Upcoming improvements include:
 git clone https://github.com/Hashx86-OS/Hashx86-OS
 cd Hashx86-OS
 ```
-
-> Legacy repository (discontinued):
-> The original Hashx86 repository is archived and no longer maintained.
-> https://github.com/sdmdg/Hashx86
 
 ### 2. Install the OS
 
