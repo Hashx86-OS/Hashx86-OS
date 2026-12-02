@@ -33,7 +33,7 @@ verified, the store shows the error and lets the user press Refresh.
 ```make
 APPSTORE_CATALOG_REPO ?= Hashx86-OS/AppStore-Hx86
 APPSTORE_CATALOG_ASSET ?= catalog.json
-APPSTORE_OS_VERSION ?= 0.1.0
+APPSTORE_OS_VERSION ?= 0.8.0
 ```
 
 Change `APPSTORE_CATALOG_REPO` to the repository that hosts the catalog, or

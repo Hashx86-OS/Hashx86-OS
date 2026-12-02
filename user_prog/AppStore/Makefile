@@ -17,7 +17,7 @@ INCLUDES = -I. -I../libhx86/include -I../libmbedtls/include -I../../include \
 # from each catalog entry's own repository.
 APPSTORE_CATALOG_REPO ?= Hashx86-OS/AppStore-Hx86
 APPSTORE_CATALOG_ASSET ?= catalog.json
-APPSTORE_OS_VERSION ?= 0.1.0
+APPSTORE_OS_VERSION ?= 0.8.0
 
 CPPFLAGS = -m32 -O2 -g -ffreestanding -fno-use-cxa-atexit -nostdlib -fno-builtin \
            -fno-rtti -fno-exceptions -fno-common -MMD -MP $(INCLUDES) \
